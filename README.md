@@ -118,6 +118,3 @@ spec:
 - Ensure your kubectl context has k10-admin or equivalent permissions
 - Verify RBAC policies allow RestorePoint creation in target namespaces
 
-## License
-
-[Add your license information here]
